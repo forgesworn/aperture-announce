@@ -4,6 +4,8 @@
 > aperture-announce reads your Aperture YAML config and publishes kind 31402
 > Nostr events so agents can discover, pay for, and consume your service.
 
+Needs: Go 1.24+ and the YAML config of an Aperture L402 proxy. Nostr relays and a Nostr key (generated if omitted); --dry-run needs no relays. No money.
+
 aperture-announce is a standalone Go binary for Aperture operators who want
 their L402 services discoverable by AI agents. Point it at your existing
 aperture.yaml, specify your relays, and your services appear in
