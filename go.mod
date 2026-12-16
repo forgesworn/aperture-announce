@@ -1,11 +1,9 @@
 module github.com/forgesworn/aperture-announce
 
-go 1.24.1
-
-toolchain go1.24.13
+go 1.26
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/goccy/go-yaml v1.19.2
 	github.com/nbd-wtf/go-nostr v0.52.3
 	github.com/stretchr/testify v1.12.1
