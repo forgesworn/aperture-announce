@@ -11,6 +11,8 @@ Announce your [Aperture](https://github.com/lightninglabs/aperture) L402 service
 
 Reads Aperture's YAML config, extracts service definitions, and publishes [kind 31402](https://github.com/forgesworn/402-announce) events to Nostr relays. AI agents using [402-mcp](https://github.com/forgesworn/402-mcp) can then discover your services via `l402_search`.
 
+**Needs:** Go 1.24+ and the YAML config of an Aperture L402 proxy. Nostr relays and a Nostr key (generated if omitted); --dry-run needs no relays. No money.
+
 ## Quick start
 
 ```bash
